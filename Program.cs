@@ -14,7 +14,6 @@ namespace Coflnet.Sky.Settings
         {
             using var host = CreateHostBuilder(args).Build();
             await DatabaseReadiness.CheckAsync(host.Services);
-            await KafkaReadiness.CheckAsync(host.Services.GetRequiredService<IConfiguration>());
             await host.RunAsync();
         }
 

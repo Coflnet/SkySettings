@@ -52,7 +52,7 @@ public class MigrationService : BackgroundService
                     return a;
                 });
         await minutehandler.Migrate();
-        logger.LogInformation("Migrated, starting to replay kafka");
+        logger.LogInformation("Migrated");
 
     }
 }

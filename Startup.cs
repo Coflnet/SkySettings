@@ -34,7 +34,6 @@ namespace Coflnet.Sky.Settings
             services.AddSettingsActivitySource();
 
             services.AddCoflnetCore();
-            services.AddHostedService<SettingsBackgroundService>();
             services.AddSingleton<ISettingsService, StorageService>();
             if (Configuration["MIGRATOR"]?.Equals("true") ?? false)
             {
